@@ -1,5 +1,11 @@
 # tooner
 
+## 0.2.6
+
+### Patch Changes
+
+- tooner 0.2.6 raises the minimum commander version to 15.1.0, with no API changes.
+
 ## 0.2.5
 
 ### Patch Changes
